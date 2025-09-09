@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Азбука Морзе - Тренажер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Тренажер Азбуки Морзе (Кириллица)</h1>
+        <div id="morse-indicator"></div>
+        <div id="morse-code-display"></div>
+        <div id="options-container" class="options-container"></div>
+        <button id="start-btn">Начать</button>
+        <div id="feedback"></div>
+        <div class="controls">
+            <div class="stage-container">
+                <strong>Этап:</strong>
+                <label><input type="radio" name="stage" value="1" checked> 1 (Буквы)</label>
+                <label><input type="radio" name="stage" value="2"> 2 (Две буквы)</label>
+                <label><input type="radio" name="stage" value="3"> 3 (Слова)</label>
+            </div>
+            <div class="toggles-container">
+                <label><input type="checkbox" id="show-code-toggle" checked> Показать код</label>
+                <label><input type="checkbox" id="sound-toggle" checked> Звук</label>
+            </div>
+            <div class="speed-control-container">
+                <label for="speed-slider">Скорость:</label>
+                <input type="range" id="speed-slider" min="0.5" max="2.5" value="1" step="0.1">
+                <span id="speed-value">1.0x</span>
+            </div>
+        </div>
+
+        
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
